@@ -244,7 +244,14 @@ export {
   createNodeSelectionStore,
 } from './core/nodeSelectionStore.js';
 
-export {$getSelection} from 'lexical';
+export {
+  $getSelection,
+  $isRangeSelection,
+  BLUR_COMMAND,
+  KEY_ENTER_COMMAND,
+  COMMAND_PRIORITY_HIGH,
+  COMMAND_PRIORITY_LOW,
+} from 'lexical';
 
 // commands
 export {$generateHtmlFromNodes as generateHtmlFromNodes} from '@lexical/html';
